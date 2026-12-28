@@ -1,0 +1,10 @@
+{
+  "domain": "stargate",
+  "name": "Stargate v4",
+  "version": "0.1.0",
+  "documentation": "https://thestargateproject.com",
+  "config_flow": true,
+  "iot_class": "local_polling",
+  "requirements": [],
+  "codeowners": []
+}

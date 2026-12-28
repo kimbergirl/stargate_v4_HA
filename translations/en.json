@@ -1,0 +1,22 @@
+{
+  "title": "Stargate v4",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Stargate v4",
+        "description": "Enter the network address of the Raspberry Pi running Stargate v4. No changes to the Pi are needed.",
+        "data": {
+          "host": "Hostname or IPv4 address",
+          "port": "HTTP port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect or invalid API response",
+      "not_ready": "Stargate reports that it is not ready"
+    },
+    "abort": {
+      "already_configured": "This Stargate is already configured"
+    }
+  }
+}

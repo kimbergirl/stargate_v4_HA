@@ -1,0 +1,76 @@
+press_symbol:
+  name: Press DHD symbol
+  description: Send one numeric DHD keypress. The Stargate appends it to its outgoing address buffer.
+  fields:
+    config_entry_id:
+      name: Stargate configuration entry
+      required: true
+      selector:
+        config_entry:
+          integration: stargate
+    symbol:
+      name: Symbol number
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 1000
+          step: 1
+          mode: box
+cycle_chevron:
+  name: Cycle chevron
+  description: Cycle the specified chevron for hardware testing.
+  fields:
+    config_entry_id:
+      name: Stargate configuration entry
+      required: true
+      selector:
+        config_entry:
+          integration: stargate
+    chevron_number:
+      name: Chevron number
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 9
+          step: 1
+          mode: box
+get_address_book:
+  name: Get address book
+  description: Return fan or standard Stargate addresses as action response data.
+  fields:
+    config_entry_id:
+      name: Stargate configuration entry
+      required: true
+      selector:
+        config_entry:
+          integration: stargate
+    type:
+      name: Address book type
+      required: true
+      selector:
+        select:
+          options:
+            - fan
+            - standard
+get_symbols:
+  name: Get symbols
+  description: Return the Stargate's supported DHD symbols and numeric values.
+  fields:
+    config_entry_id:
+      name: Stargate configuration entry
+      required: true
+      selector:
+        config_entry:
+          integration: stargate
+get_local_address:
+  name: Get local address
+  description: Return the configured local Stargate address.
+  fields:
+    config_entry_id:
+      name: Stargate configuration entry
+      required: true
+      selector:
+        config_entry:
+          integration: stargate
